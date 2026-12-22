@@ -1,0 +1,42 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+
+# Dependencies and generated files
+node_modules/
+.npm/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Other local runtimes and editors
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+target/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private inputs and large artifacts
+*.pdf
+datasets/
+uploads/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.safetensors
+*.pt
+*.onnx
